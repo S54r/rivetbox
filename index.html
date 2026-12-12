@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RivetBox Studio — Zero-AI Indie Game Arcade &amp; Press Kit</title>
+  <meta name="description" content="RivetBox Studio crafts 100% zero-AI procedural browser and Steam indie games. Play SUNBREAK, COUNTERWEIGHT, and JANKJET free in your browser — custom GLSL shaders, procedural WebAudio, and deterministic physics.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#090B0E">
+  <link rel="canonical" href="https://s54r.github.io/rivetbox/">
+
+  <!-- OpenGraph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="RivetBox Studio">
+  <meta property="og:title" content="RivetBox Studio — Hand-Forged Zero-AI Indie Games">
+  <meta property="og:description" content="Play SUNBREAK, COUNTERWEIGHT, and JANKJET instantly in your browser. 100% procedural WebGL, Canvas 2D, custom GLSL shaders, and synthesized WebAudio — zero generative AI.">
+  <meta property="og:url" content="https://s54r.github.io/rivetbox/">
+  <meta property="og:image" content="https://s54r.github.io/rivetbox/assets/sunbreak-cover.png">
+  <meta property="og:image:width" content="630">
+  <meta property="og:image:height" content="500">
+  <meta property="og:image:alt" content="SUNBREAK by RivetBox Studio — 3D Solar-Glider Roguelite">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="RivetBox Studio — Zero-AI Indie Game Arcade &amp; Press Kit">
+  <meta name="twitter:description" content="Three playable zero-AI browser games built with custom GLSL shaders, deterministic physics, and procedural WebAudio: SUNBREAK, COUNTERWEIGHT, and JANKJET.">
+  <meta name="twitter:image" content="https://s54r.github.io/rivetbox/assets/sunbreak-cover.png">
+
+  <!-- Inline Forged Brass Rivet Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23090B0E'/%3E%3Crect x='6' y='6' width='52' height='52' rx='8' fill='none' stroke='%23C8A15A' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23F5A623'/%3E%3Ccircle cx='48' cy='16' r='3' fill='%23F5A623'/%3E%3Ccircle cx='16' cy='48' r='3' fill='%23F5A623'/%3E%3Ccircle cx='48' cy='48' r='3' fill='%23F5A623'/%3E%3Cpolygon points='32,16 46,32 32,48 18,32' fill='none' stroke='%23F5A623' stroke-width='3.5'/%3E%3Ccircle cx='32' cy='32' r='5' fill='%23F5A623'/%3E%3C/svg%3E">
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- JSON-LD Structured Data: Organization + 3 VideoGame Schemas -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://s54r.github.io/rivetbox/#organization",
+        "name": "RivetBox Studio",
+        "url": "https://s54r.github.io/rivetbox/",
+        "logo": "https://s54r.github.io/rivetbox/assets/sunbreak-cover.png",
+        "description": "Independent micro-game studio crafting 100% zero-AI procedural browser and PC games using custom GLSL shaders, deterministic physics, and synthesized WebAudio.",
+        "foundingDate": "2026",
+        "knowsAbout": [
+          "Procedural WebGL Game Development",
+          "Custom GLSL Shaders",
+          "Procedural WebAudio Synthesis",
+          "Deterministic Physics Simulation"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://s54r.github.io/rivetbox/#sunbreak",
+        "name": "SUNBREAK",
+        "alternateName": "SUNBREAK — 3D Solar-Glider Roguelite",
+        "description": "Carve the horizon and outrun the eclipse in a stylized 3D solar-glider roguelite across 5 procedural biomes with 18 Sector Rig modules, Phase Shift piercing, Hangar tuning, and custom GLSL shaders.",
+        "genre": ["Racing", "Action", "Roguelite"],
+        "gamePlatform": ["Web Browser", "HTML5", "WebGL 2", "PC"],
+        "playMode": "SinglePlayer",
+        "operatingSystem": "Web Browser (Desktop & Steam Deck)",
+        "applicationCategory": "Game",
+        "url": "https://0xsmiley.itch.io/sunbreak",
+        "image": "https://s54r.github.io/rivetbox/assets/sunbreak-cover.png",
+        "screenshot": [
+          "https://s54r.github.io/rivetbox/assets/sunbreak-title.png",
+          "https://s54r.github.io/rivetbox/assets/sunbreak-eclipse.png",
+          "https://s54r.github.io/rivetbox/assets/sunbreak-saltflats.png"
+        ],
+        "author": { "@id": "https://s54r.github.io/rivetbox/#organization" },
+        "publisher": { "@id": "https://s54r.github.io/rivetbox/#organization" },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "url": "https://0xsmiley.itch.io/sunbreak"
+        }
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://s54r.github.io/rivetbox/#counterweight",
+        "name": "COUNTERWEIGHT",
+        "alternateName": "COUNTERWEIGHT — Tabletop Balance Roguelite",
+        "description": "Outwit the Broker and defy the gravity of debt in a tactile brass-scale physics roguelite. Inspect deceptive weights with your Apothecary Loupe, engineer 120Hz torque traps, and draft 18 relics across 7 escalating rounds.",
+        "genre": ["Strategy", "Tabletop", "Roguelite"],
+        "gamePlatform": ["Web Browser", "HTML5", "Canvas 2D", "PC"],
+        "playMode": "SinglePlayer",
+        "operatingSystem": "Web Browser (Desktop & Steam Deck)",
+        "applicationCategory": "Game",
+        "url": "https://0xsmiley.itch.io/counterweight",
+        "image": "https://s54r.github.io/rivetbox/assets/counterweight-cover.png",
+        "screenshot": [
+          "https://s54r.github.io/rivetbox/assets/counterweight-table.png",
+          "https://s54r.github.io/rivetbox/assets/counterweight-torque.png",
+          "https://s54r.github.io/rivetbox/assets/counterweight-loupe.png"
+        ],
+        "author": { "@id": "https://s54r.github.io/rivetbox/#organization" },
+        "publisher": { "@id": "https://s54r.github.io/rivetbox/#organization" },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "url": "https://0xsmiley.itch.io/counterweight"
+        }
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://s54r.github.io/rivetbox/#jankjet",
+        "name": "JANKJET",
+        "alternateName": "JANKJET — Physics Rage-Incremental",
+        "description": "Pilot an unstable twin-thruster scrapyard pod up a 1,000m vertical canyon to the Orbital Beacon. Smash crates, earn scrap after every glorious crash, unlock the retrofit upgrade web, and conquer Rust Bucket Purist Mode.",
+        "genre": ["Action", "Physics", "Incremental"],
+        "gamePlatform": ["Web Browser", "HTML5", "Canvas 2D", "PC"],
+        "playMode": "SinglePlayer",
+        "operatingSystem": "Web Browser (Desktop & Steam Deck)",
+        "applicationCategory": "Game",
+        "url": "https://0xsmiley.itch.io/jankjet",
+        "image": "https://s54r.github.io/rivetbox/assets/jankjet-cover.png",
+        "screenshot": [
+          "https://s54r.github.io/rivetbox/assets/jankjet-title.png",
+          "https://s54r.github.io/rivetbox/assets/jankjet-action.png",
+          "https://s54r.github.io/rivetbox/assets/jankjet-upgrades.png"
+        ],
+        "author": { "@id": "https://s54r.github.io/rivetbox/#organization" },
+        "publisher": { "@id": "https://s54r.github.io/rivetbox/#organization" },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "url": "https://0xsmiley.itch.io/jankjet"
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#top" aria-label="RivetBox Studio home">
+        <svg class="brand-mark" viewBox="0 0 36 36" width="32" height="32" aria-hidden="true">
+          <rect x="2" y="2" width="32" height="32" rx="6" fill="#101319" stroke="#C8A15A" stroke-width="1.5"/>
+          <circle cx="8" cy="8" r="1.5" fill="#F5A623"/>
+          <circle cx="28" cy="8" r="1.5" fill="#F5A623"/>
+          <circle cx="8" cy="28" r="1.5" fill="#F5A623"/>
+          <circle cx="28" cy="28" r="1.5" fill="#F5A623"/>
+          <polygon points="18,8 27,18 18,28 9,18" fill="none" stroke="#F5A623" stroke-width="1.75"/>
+          <circle cx="18" cy="18" r="2.75" fill="#F5A623"/>
+        </svg>
+        <span class="brand-name">RivetBox Studio</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#arcade">Arcade</a>
+        <a href="#manifesto">Zero-AI Craft</a>
+        <a href="#press-kit">Press Kit</a>
+        <a href="#gallery">Screenshots</a>
+      </nav>
+
+      <a class="btn btn-amber btn-compact" href="#arcade">
+        <span>Play Free Now</span>
+        <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+          <path d="M5 3.5l7.5 4.5L5 12.5V3.5z"/>
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero Showcase Stage -->
+    <section id="top" class="hero">
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <h1>Hand-forged browser games. Zero generative AI.</h1>
+          <p class="hero-lead">
+            RivetBox Studio builds tactile, instant-boot indie games from raw math: custom GLSL shaders, procedural WebAudio foley, and deterministic 120Hz physics. Play all three live prototypes directly in your browser today — built clean for Steam Next Fest June 2027.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-amber" href="https://0xsmiley.itch.io/sunbreak" target="_blank" rel="noopener noreferrer">
+              <span>Launch SUNBREAK</span>
+              <svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                <path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/>
+              </svg>
+            </a>
+            <a class="btn btn-brass" href="#press-kit">
+              <span>Press Kit &amp; Fact Sheet</span>
+            </a>
+          </div>
+
+          <dl class="hero-telemetry" aria-label="Studio technical summary">
+            <div>
+              <dt>Live Browser Titles</dt>
+              <dd>3 Playable Builds</dd>
+            </div>
+            <div>
+              <dt>Generative AI</dt>
+              <dd>0% Art · 0% Audio</dd>
+            </div>
+            <div>
+              <dt>Target Frame Rate</dt>
+              <dd>60 FPS · 120Hz Sim</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Interactive Live Arcade Stage -->
+        <div class="hero-stage" aria-label="Featured playable games switcher">
+          <div class="stage-frame">
+            <img
+              id="stage-image"
+              src="assets/sunbreak-eclipse.png"
+              alt="SUNBREAK Eclipse Zenith 3D gameplay capture"
+              width="1280"
+              height="720"
+            >
+            <div class="stage-overlay">
+              <div class="stage-meta">
+                <span id="stage-genre" class="mono-pill">Racing · 3D Solar-Glider Roguelite</span>
+                <p id="stage-caption" class="stage-caption">Carve the horizon across 5 procedural biomes at 680+ KM/H.</p>
+              </div>
+              <a id="stage-play-link" class="btn btn-amber btn-compact" href="https://0xsmiley.itch.io/sunbreak" target="_blank" rel="noopener noreferrer">
+                <span>Play Free</span>
+                <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="stage-tabs" role="tablist" aria-label="Select featured RivetBox game">
+            <button
+              type="button"
+              role="tab"
+              aria-selected="true"
+              class="stage-tab is-active"
+              data-game="sunbreak"
+            >
+              <span class="stage-tab-title">SUNBREAK</span>
+              <span class="stage-tab-sub">WebGL 2 · GLSL</span>
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected="false"
+              class="stage-tab"
+              data-game="counterweight"
+            >
+              <span class="stage-tab-title">COUNTERWEIGHT</span>
+              <span class="stage-tab-sub">120Hz Balance</span>
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected="false"
+              class="stage-tab"
+              data-game="jankjet"
+            >
+              <span class="stage-tab-title">JANKJET</span>
+              <span class="stage-tab-sub">Twin-Thruster</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Playable Arcade Dossiers -->
+    <section id="arcade" class="section">
+      <div class="shell">
+        <div class="section-head">
+          <h2>Playable Arcade Catalog</h2>
+          <p>
+            Every build launches immediately in desktop browsers with zero downloads, zero accounts, and full controller or keyboard support.
+          </p>
+        </div>
+
+        <div class="dossier-stack">
+          <!-- GAME 1: SUNBREAK -->
+          <article id="sunbreak" class="dossier">
+            <div class="dossier-media">
+              <button
+                type="button"
+                class="cover-trigger"
+                data-lightbox-src="assets/sunbreak-cover.png"
+                data-lightbox-title="SUNBREAK — Official Cover Art (100% Procedural Three.js)"
+                aria-label="Inspect SUNBREAK cover art in lightbox"
+              >
+                <img src="assets/sunbreak-cover.png" alt="SUNBREAK official cover art showing the Solar Skimmer gliding toward an eclipsed horizon" width="630" height="500" loading="eager">
+                <span class="status-tag">Browser Playable</span>
+              </button>
+
+              <div class="thumb-strip" aria-label="SUNBREAK gameplay screenshots">
+                <button type="button" class="thumb-btn" data-lightbox-src="assets/sunbreak-title.png" data-lightbox-title="SUNBREAK — Title Horizon &amp; Solar Skimmer Craft">
+                  <img src="assets/sunbreak-title.png" alt="SUNBREAK title screen" width="1280" height="720" loading="lazy">
+                </button>
+                <button type="button" class="thumb-btn" data-lightbox-src="assets/sunbreak-saltflats.png" data-lightbox-title="SUNBREAK — Biome 1: Gilded Salt Flats &amp; Overdrive Graze">
+                  <img src="assets/sunbreak-saltflats.png" alt="SUNBREAK Gilded Salt Flats gameplay" width="1280" height="720" loading="lazy">
+                </button>
+                <button type="button" class="thumb-btn" data-lightbox-src="assets/sunbreak-eclipse.png" data-lightbox-title="SUNBREAK — Biome 5: Eclipse Zenith Final Sprint">
+                  <img src="assets/sunbreak-eclipse.png" alt="SUNBREAK Eclipse Zenith biome gameplay" width="1280" height="720" loading="lazy">
+                </button>
+              </div>
+            </div>
+
+            <div class="dossier-body">
+              <div class="dossier-header">
+                <h3>SUNBREAK</h3>
+                <span class="mono-pill">Racing / 3D Solar-Glider Roguelite</span>
+              </div>
+              <p class="dossier-tagline">Carve the horizon. Outrun the eclipse.</p>
+              <p class="dossier-desc">
+                Pilot the razor-sculpted Solar Skimmer across five shifting biomes — from Gilded Salt Flats and Obsidian Prism Canyons to the blazing Eclipse Zenith. Graze monoliths within 2.8 meters to stack an 8× Overdrive multiplier, Phase Shift directly through laser curtains, and draft from 18 synergistic Solar Rig modules at every 2.0 km Sector Gate.
+              </p>
+
+              <ul class="feature-list">
+                <li>5 procedural 3D biomes (0 to 10.0 km Solar Circuit + Endless Eclipse Loop)</li>
+                <li>Daily UTC-seeded Sunrun &amp; unlockable Zen Sunset cruise mode</li>
+                <li>6 permanent Hangar tuning nodes, 4 procedural GLSL shader skins, 12 Solar Medals</li>
+              </ul>
+
+              <dl class="spec-grid">
+                <div>
+                  <dt>Renderer</dt>
+                  <dd>Three.js + Custom GLSL</dd>
+                </div>
+                <div>
+                  <dt>Audio</dt>
+                  <dd>Procedural WebAudio</dd>
+                </div>
+                <div>
+                  <dt>Controls</dt>
+                  <dd>A/D, W/S, Space · Gamepad</dd>
+                </div>
+                <div>
+                  <dt>Viewport</dt>
+                  <dd>1280×720 / 800 · 60 FPS</dd>
+                </div>
+              </dl>
+
+              <div class="dossier-actions">
+                <a class="btn btn-amber" href="https://0xsmiley.itch.io/sunbreak" target="_blank" rel="noopener noreferrer">
+                  <span>Play SUNBREAK in Browser</span>
+                  <svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                    <path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/>
+                  </svg>
+                </a>
+                <button type="button" class="btn btn-ghost" data-lightbox-src="assets/sunbreak-eclipse.png" data-lightbox-title="SUNBREAK — Biome 5: Eclipse Zenith Final Sprint">
+                  <span>View Screenshots</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- GAME 2: COUNTERWEIGHT -->
+          <article id="counterweight" class="dossier dossier-reverse">
+            <div class="dossier-media">
+              <button
+                type="button"
+                class="cover-trigger"
+                data-lightbox-src="assets/counterweight-cover.png"
+                data-lightbox-title="COUNTERWEIGHT — Official Cover Art (100% Procedural Canvas 2D)"
+                aria-label="Inspect COUNTERWEIGHT cover art in lightbox"
+              >
+                <img src="assets/counterweight-cover.png" alt="COUNTERWEIGHT official cover art featuring a gilded brass balance scale and the cloaked Broker" width="630" height="500" loading="lazy">
+                <span class="status-tag">Browser Playable</span>
+              </button>
+
+              <div class="thumb-strip" aria-label="COUNTERWEIGHT gameplay screenshots">
+                <button type="button" class="thumb-btn" data-lightbox-src="assets/counterweight-table.png" data-lightbox-title="COUNTERWEIGHT — Title Table &amp; Brass Apothecary Scale">
+                  <img src="assets/counterweight-table.png" alt="COUNTERWEIGHT title table screen" width="1280" height="720" loading="lazy">
+                </button>
+                <button type="button" class="thumb-btn" data-lightbox-src="assets/counterweight-torque.png" data-lightbox-title="COUNTERWEIGHT — Live Torque Preview &amp; Lever-Arm Multipliers">
+                  <img src="assets/counterweight-torque.png" alt="COUNTERWEIGHT torque preview gameplay" width="1280" height="720" loading="lazy">
+                </button>
+                <button type="button" class="thumb-btn" data-lightbox-src="assets/counterweight-loupe.png" data-lightbox-title="COUNTERWEIGHT — Apothecary Loupe Inspection &amp; Broker Tell">
+                  <img src="assets/counterweight-loupe.png" alt="COUNTERWEIGHT Apothecary Loupe inspection screen" width="1280" height="720" loading="lazy">
+                </button>
+              </div>
+            </div>
+
+            <div class="dossier-body">
+              <div class="dossier-header">
+                <h3>COUNTERWEIGHT</h3>
+                <span class="mono-pill">Strategy / Tabletop Balance Roguelite</span>
+              </div>
+              <p class="dossier-tagline">Outwit the Broker. Defy the gravity of debt.</p>
+              <p class="dossier-desc">
+                Sit across emerald velvet from a masked Debt Broker with only a 120Hz brass apothecary scale between you. Inspect forged Hollow Lead and ticking Rust Bombs through your secret Apothecary Loupe, land Golden Equilibrium multipliers on outer 4× lever notches, or bait the Broker into tipping the beam for a devastating backfire slash.
+              </p>
+
+              <ul class="feature-list">
+                <li>120Hz rigid-beam torque physics across 8 notched lever cradles (1× to 4×)</li>
+                <li>7-Round Escalating Debt Runs + 18 Vault Relics, 3 Contracts, 12 Ledger Seals</li>
+                <li>Endless Ledger Mode &amp; Daily Assay Seed with tactile procedural brass foley</li>
+              </ul>
+
+              <dl class="spec-grid">
+                <div>
+                  <dt>Renderer</dt>
+                  <dd>Procedural Canvas 2D</dd>
+                </div>
+                <div>
+                  <dt>Audio</dt>
+                  <dd>Synthesized Brass Foley</dd>
+                </div>
+                <div>
+                  <dt>Controls</dt>
+                  <dd>Mouse / Touch / Keys 1–8</dd>
+                </div>
+                <div>
+                  <dt>Build Size</dt>
+                  <dd>~51 KB Web Bundle</dd>
+                </div>
+              </dl>
+
+              <div class="dossier-actions">
+                <a class="btn btn-amber" href="https://0xsmiley.itch.io/counterweight" target="_blank" rel="noopener noreferrer">
+                  <span>Play COUNTERWEIGHT in Browser</span>
+                  <svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                    <path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/>
+                  </svg>
+                </a>
+                <button type="button" class="btn btn-ghost" data-lightbox-src="assets/counterweight-torque.png" data-lightbox-title="COUNTERWEIGHT — Live Torque Preview &amp; Lever-Arm Multipliers">
+                  <span>View Screenshots</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- GAME 3: JANKJET -->
+          <article id="jankjet" class="dossier">
+            <div class="dossier-media">
+              <button
+                type="button"
+                class="cover-trigger"
+                data-lightbox-src="assets/jankjet-cover.png"
+                data-lightbox-title="JANKJET — Official Cover Art (100% Procedural Canvas 2D)"
+                aria-label="Inspect JANKJET cover art in lightbox"
+              >
+                <img src="assets/jankjet-cover.png" alt="JANKJET official cover art showing the twin-thruster scrapyard pod blasting upward through crates" width="630" height="500" loading="lazy">
+                <span class="status-tag">Browser Playable</span>
+              </button>
+
+              <div class="thumb-strip" aria-label="JANKJET gameplay screenshots">
+                <button type="button" class="thumb-btn" data-lightbox-src="assets/jankjet-title.png" data-lightbox-title="JANKJET — Scrapyard Launchpad Title Screen">
+                  <img src="assets/jankjet-title.png" alt="JANKJET title screen" width="1280" height="720" loading="lazy">
+                </button>
+                <button type="button" class="thumb-btn" data-lightbox-src="assets/jankjet-action.png" data-lightbox-title="JANKJET — Dual-Thruster Crate Smash &amp; Torque Recovery">
+                  <img src="assets/jankjet-action.png" alt="JANKJET crate smash gameplay" width="1280" height="720" loading="lazy">
+                </button>
+                <button type="button" class="thumb-btn" data-lightbox-src="assets/jankjet-upgrades.png" data-lightbox-title="JANKJET — Retrofit Schematic Upgrade Web">
+                  <img src="assets/jankjet-upgrades.png" alt="JANKJET retrofit upgrade schematic web" width="1280" height="720" loading="lazy">
+                </button>
+              </div>
+            </div>
+
+            <div class="dossier-body">
+              <div class="dossier-header">
+                <h3>JANKJET</h3>
+                <span class="mono-pill">Action / Physics Rage-Incremental</span>
+              </div>
+              <p class="dossier-tagline">Twin-thruster scrapyard climb. 1,000 meters to orbit.</p>
+              <p class="dossier-desc">
+                Slapstick dual-nozzle lunar-lander physics meets an instant-gratification schematic upgrade web. Your first flight crashes in twenty seconds — and immediately banks enough Scrap to bolt on Afterburners, Drogue Airbrakes, RCS Flippers, and a Winch Grapple for the climb past Crane Spires to the 1,000m Orbital Beacon.
+              </p>
+
+              <ul class="feature-list">
+                <li>Deterministic 120Hz substepped torque physics with instant 0.15s quick-restart</li>
+                <li>Unlockable Zero-Upgrade "Rust Bucket" Purist Mode &amp; Ghost PB replay line</li>
+                <li>Full Steam Deck analog L2/R2 trigger support, Speedrun Splits &amp; 16 achievements</li>
+              </ul>
+
+              <dl class="spec-grid">
+                <div>
+                  <dt>Renderer</dt>
+                  <dd>Procedural Canvas 2D</dd>
+                </div>
+                <div>
+                  <dt>Audio</dt>
+                  <dd>WebAudio Thruster Synth</dd>
+                </div>
+                <div>
+                  <dt>Controls</dt>
+                  <dd>A/D, Shift, E, R · L2/R2</dd>
+                </div>
+                <div>
+                  <dt>Build Size</dt>
+                  <dd>~65 KB Web Bundle</dd>
+                </div>
+              </dl>
+
+              <div class="dossier-actions">
+                <a class="btn btn-amber" href="https://0xsmiley.itch.io/jankjet" target="_blank" rel="noopener noreferrer">
+                  <span>Play JANKJET in Browser</span>
+                  <svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                    <path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/>
+                  </svg>
+                </a>
+                <button type="button" class="btn btn-ghost" data-lightbox-src="assets/jankjet-upgrades.png" data-lightbox-title="JANKJET — Retrofit Schematic Upgrade Web">
+                  <span>View Screenshots</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 100% Zero-AI Craft Manifesto -->
+    <section id="manifesto" class="section section-tinted">
+      <div class="shell manifesto-layout">
+        <div class="manifesto-lead">
+          <h2>100% Zero-AI Craft Manifesto</h2>
+          <p>
+            Players can feel the difference between generated slurry and systems engineered by hand. Every RivetBox Studio release ships with zero generative AI imagery, zero AI voice or music stems, and zero stock asset bloat.
+          </p>
+          <p>
+            Our commitment is both aesthetic and commercial: maintaining a verifiable, 100% AI-free Steam disclosure posture ahead of our June 2027 Steam Next Fest slate while delivering razor-fast, sub-megabyte browser builds that run locked at 60 FPS on everything from thin laptops to Steam Deck.
+          </p>
+        </div>
+
+        <div class="manifesto-ledger" aria-label="Zero-AI craft pipeline specification">
+          <div class="ledger-row">
+            <div class="ledger-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5">
+                <polygon points="12 3 21 8.5 21 15.5 12 21 3 15.5 3 8.5 12 3"/>
+                <path d="M12 12l9-3.5M12 12v9M12 12L3 8.5"/>
+              </svg>
+            </div>
+            <div>
+              <h3>Custom GLSL Shaders &amp; Procedural Geometry</h3>
+              <p>Mirrored salt flats, solar eclipses, brass patina, and industrial girders are authored directly in fragment shaders, Three.js geometry, and Canvas 2D vector paths — zero AI textures.</p>
+            </div>
+          </div>
+
+          <div class="ledger-row">
+            <div class="ledger-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M3 12h3l2.5-6 3.5 12 3-9 2 3h4"/>
+              </svg>
+            </div>
+            <div>
+              <h3>Procedural WebAudio Synthesis &amp; Foley</h3>
+              <p>Every pentatonic graze chime, apothecary weight clink, wax seal crack, and twin-nozzle thruster roar is synthesized live via WebAudio oscillators, filtered noise, and envelopes.</p>
+            </div>
+          </div>
+
+          <div class="ledger-row">
+            <div class="ledger-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M12 7v5l3.5 2"/>
+              </svg>
+            </div>
+            <div>
+              <h3>Deterministic Physics &amp; Seeded Runs</h3>
+              <p>Fixed-timestep 60Hz–120Hz simulation loops and seeded PRNGs ensure competitive Daily Runs, Ghost PB replays, and consistent feel across 60Hz, 120Hz, and 144Hz monitors.</p>
+            </div>
+          </div>
+
+          <div class="ledger-row">
+            <div class="ledger-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/>
+                <path d="M9 12.2l2 2 4.2-4.4"/>
+              </svg>
+            </div>
+            <div>
+              <h3>Clean Steam AI-Free Posture (June 2027)</h3>
+              <p>Every browser prototype serves as live public validation on the road to expanded PC &amp; Steam Deck releases for Steam Next Fest June 2027 — with zero AI-content disclosure flags.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Press Kit & Fact Sheet -->
+    <section id="press-kit" class="section">
+      <div class="shell">
+        <div class="section-head section-head-row">
+          <div>
+            <h2>Press Kit &amp; Fact Sheet</h2>
+            <p>
+              Verified metadata, controls, embed specs, and raw 1280×720 screenshots cleared for editorial coverage, YouTube showcases, and livestreaming.
+            </p>
+          </div>
+          <button type="button" id="copy-facts-btn" class="btn btn-brass">
+            <svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <rect x="5" y="5" width="8.5" height="8.5" rx="1.5"/>
+              <path d="M3.5 11H3a1.5 1.5 0 0 1-1.5-1.5V3A1.5 1.5 0 0 1 3 1.5h6.5A1.5 1.5 0 0 1 11 3v.5"/>
+            </svg>
+            <span id="copy-facts-label">Copy Plaintext Fact Sheet</span>
+          </button>
+        </div>
+
+        <div class="press-grid">
+          <div class="fact-sheet">
+            <h3>Studio Fact Sheet</h3>
+            <dl class="fact-list">
+              <div>
+                <dt>Studio Name</dt>
+                <dd>RivetBox Studio</dd>
+              </div>
+              <div>
+                <dt>Founded</dt>
+                <dd>2026 (Independent Label)</dd>
+              </div>
+              <div>
+                <dt>Asset Policy</dt>
+                <dd>100% Zero-AI (Procedural Code, GLSL, WebAudio)</dd>
+              </div>
+              <div>
+                <dt>Live Browser Builds</dt>
+                <dd>SUNBREAK, COUNTERWEIGHT, JANKJET (Free HTML5)</dd>
+              </div>
+              <div>
+                <dt>Steam Roadmap</dt>
+                <dd>PC &amp; Steam Deck · Targeting June 2027 Next Fest</dd>
+              </div>
+              <div>
+                <dt>Press &amp; Creator Rights</dt>
+                <dd>Monetized video, reviews, and live streams expressly permitted</dd>
+              </div>
+              <div>
+                <dt>Official Arcade</dt>
+                <dd><a href="https://s54r.github.io/rivetbox/">https://s54r.github.io/rivetbox/</a></dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="spec-table-wrap">
+            <h3>Game Specs, Controls &amp; Embed Matrix</h3>
+            <div class="table-scroll">
+              <table class="spec-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Title</th>
+                    <th scope="col">Genre</th>
+                    <th scope="col">Controls</th>
+                    <th scope="col">Embed Viewport</th>
+                    <th scope="col">Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row"><a href="https://0xsmiley.itch.io/sunbreak" target="_blank" rel="noopener noreferrer">SUNBREAK</a></th>
+                    <td>3D Solar-Glider Roguelite</td>
+                    <td><code>A/D</code> Steer · <code>W/S</code> Boost/Brake · <code>Space</code> Phase · Gamepad</td>
+                    <td><code>1280×720</code> / <code>1280×800</code> (WebGL 2, 60fps)</td>
+                    <td><span class="live-dot">Live Free</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row"><a href="https://0xsmiley.itch.io/counterweight" target="_blank" rel="noopener noreferrer">COUNTERWEIGHT</a></th>
+                    <td>Tabletop Balance Roguelite</td>
+                    <td>Mouse / Touch drag-drop · Loupe inspect · Keys <code>1–8</code></td>
+                    <td><code>1280×720</code> / <code>1280×800</code> (Canvas 2D, 120Hz sim)</td>
+                    <td><span class="live-dot">Live Free</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row"><a href="https://0xsmiley.itch.io/jankjet" target="_blank" rel="noopener noreferrer">JANKJET</a></th>
+                    <td>Physics Rage-Incremental</td>
+                    <td><code>A/D</code> Thrusters · <code>Shift</code> Boost · <code>E</code> Winch · <code>R</code> Reset · <code>L2/R2</code></td>
+                    <td><code>1280×720</code> / <code>1280×800</code> (Canvas 2D, 120Hz sim)</td>
+                    <td><span class="live-dot">Live Free</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Verified Press Screenshot Gallery -->
+    <section id="gallery" class="section section-tinted">
+      <div class="shell">
+        <div class="section-head section-head-row">
+          <div>
+            <h2>Screenshot Gallery</h2>
+            <p>
+              Direct in-engine captures and cover art — click any image to inspect full resolution or download for press articles.
+            </p>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter screenshots by game">
+            <button type="button" role="tab" aria-selected="true" class="filter-btn is-active" data-filter="all">All (12)</button>
+            <button type="button" role="tab" aria-selected="false" class="filter-btn" data-filter="sunbreak">SUNBREAK</button>
+            <button type="button" role="tab" aria-selected="false" class="filter-btn" data-filter="counterweight">COUNTERWEIGHT</button>
+            <button type="button" role="tab" aria-selected="false" class="filter-btn" data-filter="jankjet">JANKJET</button>
+          </div>
+        </div>
+
+        <div id="gallery-grid" class="gallery-grid">
+          <figure class="gallery-item" data-category="sunbreak">
+            <button type="button" class="gallery-trigger" data-lightbox-src="assets/sunbreak-cover.png" data-lightbox-title="SUNBREAK — Official Key Art (630×500)">
+              <img src="assets/sunbreak-cover.png" alt="SUNBREAK key art" width="630" height="500" loading="lazy">
+            </button>
+            <figcaption>
+              <span>SUNBREAK · Key Art</span>
+              <a href="assets/sunbreak-cover.png" download="rivetbox-sunbreak-cover.png">PNG</a>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="sunbreak">
+            <button type="button" class="gallery-trigger" data-lightbox-src="assets/sunbreak-eclipse.png" data-lightbox-title="SUNBREAK — Biome 5: Eclipse Zenith (1280×720)">
+              <img src="assets/sunbreak-eclipse.png" alt="SUNBREAK Biome 5 Eclipse Zenith capture" width="1280" height="720" loading="lazy">
+            </button>
+            <figcaption>
+              <span>SUNBREAK · Eclipse Zenith</span>
+              <a href="assets/sunbreak-eclipse.png" download="rivetbox-sunbreak-eclipse.png">PNG</a>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="sunbreak">
+            <button type="button" class="gallery-trigger" data-lightbox-src="assets/sunbreak-title.png" data-lightbox-title="SUNBREAK — Title Horizon (1280×720)">
+              <img src="assets/sunbreak-title.png" alt="SUNBREAK title screen capture" width="1280" height="720" loading="lazy">
+            </button>
+            <figcaption>
+              <span>SUNBREAK · Title Horizon</span>
+              <a href="assets/sunbreak-title.png" download="rivetbox-sunbreak-title.png">PNG</a>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="sunbreak">
+            <button type="button" class="gallery-trigger" data-lightbox-src="assets/sunbreak-saltflats.png" data-lightbox-title="SUNBREAK — Biome 1: Gilded Salt Flats (1280×720)">
+              <img src="assets/sunbreak-saltflats.png" alt="SUNBREAK Gilded Salt Flats capture" width="1280" height="720" loading="lazy">
+            </button>
+            <figcaption>
+              <span>SUNBREAK · Salt Flats</span>
+              <a href="assets/sunbreak-saltflats.png" download="rivetbox-sunbreak-saltflats.png">PNG</a>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="counterweight">
+            <button type="button" class="gallery-trigger" data-lightbox-src="assets/counterweight-cover.png" data-lightbox-title="COUNTERWEIGHT — Official Key Art (630×500)">
+              <img src="assets/counterweight-cover.png" alt="COUNTERWEIGHT key art" width="630" height="500" loading="lazy">
+            </button>
+            <figcaption>
+              <span>COUNTERWEIGHT · Key Art</span>
+              <a href="assets/counterweight-cover.png" download="rivetbox-counterweight-cover.png">PNG</a>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="counterweight">
+            <button type="button" class="gallery-trigger" data-lightbox-src="assets/counterweight-table.png" data-lightbox-title="COUNTERWEIGHT — Title Table (1280×720)">
+              <img src="assets/counterweight-table.png" alt="COUNTERWEIGHT title table capture" width="1280" height="720" loading="lazy">
+            </button>
+            <figcaption>
+              <span>COUNTERWEIGHT · Title Table</span>
+              <a href="assets/counterweight-table.png" download="rivetbox-counterweight-table.png">PNG</a>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="counterweight">
+            <button type="button" class="gallery-trigger" data-lightbox-src="assets/counterweight-torque.png" data-lightbox-title="COUNTERWEIGHT — Live Torque Preview (1280×720)">
+              <img src="assets/counterweight-torque.png" alt="COUNTERWEIGHT live torque preview capture" width="1280" height="720" loading="lazy">
+            </button>
+            <figcaption>
+              <span>COUNTERWEIGHT · Torque Preview</span>
+              <a href="assets/counterweight-torque.png" download="rivetbox-counterweight-torque.png">PNG</a>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="counterweight">
+            <button type="button" class="gallery-trigger" data-lightbox-src="assets/counterweight-loupe.png" data-lightbox-title="COUNTERWEIGHT — Apothecary Loupe &amp; Broker Tell (1280×720)">
+              <img src="assets/counterweight-loupe.png" alt="COUNTERWEIGHT Loupe inspection capture" width="1280" height="720" loading="lazy">
+            </button>
+            <figcaption>
+              <span>COUNTERWEIGHT · Loupe &amp; Broker</span>
+              <a href="assets/counterweight-loupe.png" download="rivetbox-counterweight-loupe.png">PNG</a>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="jankjet">
+            <button type="button" class="gallery-trigger" data-lightbox-src="assets/jankjet-cover.png" data-lightbox-title="JANKJET — Official Key Art (630×500)">
+              <img src="assets/jankjet-cover.png" alt="JANKJET key art" width="630" height="500" loading="lazy">
+            </button>
+            <figcaption>
+              <span>JANKJET · Key Art</span>
+              <a href="assets/jankjet-cover.png" download="rivetbox-jankjet-cover.png">PNG</a>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="jankjet">
+            <button type="button" class="gallery-trigger" data-lightbox-src="assets/jankjet-title.png" data-lightbox-title="JANKJET — Launchpad Title Screen (1280×720)">
+              <img src="assets/jankjet-title.png" alt="JANKJET title screen capture" width="1280" height="720" loading="lazy">
+            </button>
+            <figcaption>
+              <span>JANKJET · Launchpad</span>
+              <a href="assets/jankjet-title.png" download="rivetbox-jankjet-title.png">PNG</a>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="jankjet">
+            <button type="button" class="gallery-trigger" data-lightbox-src="assets/jankjet-action.png" data-lightbox-title="JANKJET — Twin-Thruster Crate Smash (1280×720)">
+              <img src="assets/jankjet-action.png" alt="JANKJET crate smash gameplay capture" width="1280" height="720" loading="lazy">
+            </button>
+            <figcaption>
+              <span>JANKJET · Crate Smash</span>
+              <a href="assets/jankjet-action.png" download="rivetbox-jankjet-action.png">PNG</a>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="jankjet">
+            <button type="button" class="gallery-trigger" data-lightbox-src="assets/jankjet-upgrades.png" data-lightbox-title="JANKJET — Retrofit Schematic Upgrade Web (1280×720)">
+              <img src="assets/jankjet-upgrades.png" alt="JANKJET upgrade web capture" width="1280" height="720" loading="lazy">
+            </button>
+            <figcaption>
+              <span>JANKJET · Retrofit Web</span>
+              <a href="assets/jankjet-upgrades.png" download="rivetbox-jankjet-upgrades.png">PNG</a>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div class="footer-brand">
+        <strong>RivetBox Studio</strong>
+        <p>Zero-AI procedural micro-games forged in TypeScript, GLSL, and WebAudio.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://0xsmiley.itch.io/sunbreak" target="_blank" rel="noopener noreferrer">SUNBREAK</a>
+        <a href="https://0xsmiley.itch.io/counterweight" target="_blank" rel="noopener noreferrer">COUNTERWEIGHT</a>
+        <a href="https://0xsmiley.itch.io/jankjet" target="_blank" rel="noopener noreferrer">JANKJET</a>
+        <a href="llms.txt">llms.txt</a>
+        <a href="sitemap.xml">Sitemap</a>
+      </div>
+      <p class="footer-copy">&copy; 2026 RivetBox Studio. 0% Generative AI.</p>
+    </div>
+  </footer>
+
+  <!-- Accessible Screenshot Lightbox -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-panel">
+      <div class="lightbox-bar">
+        <p id="lightbox-caption" class="lightbox-caption"></p>
+        <div class="lightbox-controls">
+          <a id="lightbox-download" class="btn btn-ghost btn-compact" href="#" download>Download PNG</a>
+          <button type="button" id="lightbox-prev" class="icon-btn" aria-label="Previous screenshot">
+            <svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M10 3.5L5.5 8 10 12.5"/></svg>
+          </button>
+          <button type="button" id="lightbox-next" class="icon-btn" aria-label="Next screenshot">
+            <svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M6 3.5L10.5 8 6 12.5"/></svg>
+          </button>
+          <button type="button" id="lightbox-close" class="icon-btn" aria-label="Close lightbox" data-lightbox-close>
+            <svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M4 4l8 8M12 4l-8 8"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="lightbox-stage">
+        <img id="lightbox-img" src="assets/sunbreak-eclipse.png" alt="SUNBREAK — Biome 5: Eclipse Zenith">
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

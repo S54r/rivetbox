@@ -1,0 +1,30 @@
+# RivetBox Studio — Official Zero-AI Indie Game Arcade & Press Kit
+
+> RivetBox Studio crafts 100% zero-AI procedural browser and PC indie games using custom GLSL shaders, procedural Three.js and Canvas 2D geometry, synthesized WebAudio foley, and deterministic 60Hz–120Hz physics.
+
+- Official Arcade & Press Kit: https://s54r.github.io/rivetbox/
+- Asset Policy: 0% Generative AI (zero AI-generated art, textures, audio, or voice — clean Steam AI-free posture targeting Steam Next Fest June 2027)
+- Creator & Press Rights: Monetized video coverage, reviews, and livestreams are expressly permitted.
+
+## Live Browser-Playable Games (Free HTML5)
+
+- **SUNBREAK** — Stylized 3D Solar-Glider Roguelite (`Racing / Action / Roguelite`)
+  - Play Free in Browser: https://0xsmiley.itch.io/sunbreak
+  - Tech: Three.js + custom GLSL shaders, procedural WebAudio, 5 biomes (`0 → 10.0 km` + Endless Eclipse Loop), 18 Sector Rig draft modules, Daily Seeded Sunrun, Zen Sunset mode, 1280×720 / 1280×800 locked 60fps.
+
+- **COUNTERWEIGHT** — Tabletop Balance Roguelite (`Strategy / Tabletop / Roguelite`)
+  - Play Free in Browser: https://0xsmiley.itch.io/counterweight
+  - Tech: Procedural Canvas 2D + synthesized brass foley, 120Hz beam torque simulation across 8 lever notches (`1×–4×`), Apothecary Loupe weight inspection, 7-Round runs, 18 Vault Relics, 3 Contracts, Endless Ledger Mode, Daily Assay Seed.
+
+- **JANKJET** — Twin-Thruster Physics Rage-Incremental (`Action / Physics / Incremental`)
+  - Play Free in Browser: https://0xsmiley.itch.io/jankjet
+  - Tech: Procedural Canvas 2D + WebAudio thruster synthesis, 120Hz substepped rigid-body physics, 1,000m vertical scrapyard climb, schematic retrofit upgrade web, Zero-Upgrade Rust Bucket Purist Mode, Ghost PB replay, full Steam Deck L2/R2 analog gamepad support.
+
+## Verified Press Assets (0% AI)
+
+- SUNBREAK Cover Art: https://s54r.github.io/rivetbox/assets/sunbreak-cover.png
+- SUNBREAK Eclipse Zenith Capture: https://s54r.github.io/rivetbox/assets/sunbreak-eclipse.png
+- COUNTERWEIGHT Cover Art: https://s54r.github.io/rivetbox/assets/counterweight-cover.png
+- COUNTERWEIGHT Torque Preview Capture: https://s54r.github.io/rivetbox/assets/counterweight-torque.png
+- JANKJET Cover Art: https://s54r.github.io/rivetbox/assets/jankjet-cover.png
+- JANKJET Crate Smash Capture: https://s54r.github.io/rivetbox/assets/jankjet-action.png
