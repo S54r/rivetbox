@@ -358,7 +358,7 @@ a {
 
 .stage-tabs {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.65rem;
 }
 
@@ -530,6 +530,10 @@ a {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 0.65rem;
   margin-top: 0.75rem;
+}
+
+.thumb-strip-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 
 .thumb-btn {
@@ -1064,6 +1068,10 @@ a {
 
   .stage-tabs {
     grid-template-columns: 1fr;
+  }
+
+  .thumb-strip-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .spec-grid,
