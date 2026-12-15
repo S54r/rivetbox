@@ -10,21 +10,26 @@
 
 - **COLD SPLICE** — 1974 Nazaré Canyon Deep-Sea Analog Horror-Mystery (`Horror / Mystery / Analog Thriller` · Steam & PS5 Candidate)
   - Play Free in Browser: https://0xsmiley.itch.io/cold-splice?src=rivetbox_site
-  - Tech: Three.js + authentic 1974 PS1/CRT GLSL shader pipeline, procedural WebAudio hull creaks/sonar/telegraph DSP, 5 escalating subsea cable shifts inside bathysphere `SINO-04` at `1,400m`, 19 Hz Mimic oscilloscope detection, exterior halogen floodlight reveals, multiple endings, 173 KB zipped browser build, 1280×720 / 1280×800 locked 60fps.
+  - Tech: Three.js + brighter 1974 PS1/CRT GLSL shader pipeline, auto-overview cockpit, pulsing Cable #1 reticle, clickable Brass Instrument Dock + inline CRT tuner, procedural WebAudio hull creaks/sonar/telegraph DSP, 5 escalating subsea cable shifts inside bathysphere `SINO-04` at `1,400m`, 19 Hz Mimic oscilloscope detection, exterior halogen floodlight reveals, 181 KB zipped browser build, 60fps.
 
 - **SUNBREAK** — Stylized 3D Solar-Glider Roguelite (`Racing / Action / Roguelite`)
   - Play Free in Browser: https://0xsmiley.itch.io/sunbreak?src=rivetbox_site
-  - Tech: Three.js + custom GLSL shaders, procedural WebAudio, 5 biomes (`0 → 10.0 km` + Endless Eclipse Loop), 18 Sector Rig draft modules, Daily Seeded Sunrun, Zen Sunset mode, 1280×720 / 1280×800 locked 60fps.
+  - Tech: Three.js + custom GLSL shaders, instant WebGL warmup + click-anywhere launch, Biome 1 420m Phase Shift Energy Barrier tutorial, `<0.5s` `SPACE`/`R` retry, procedural WebAudio, 5 biomes (`0 → 10.0 km` + Endless Eclipse Loop), 18 Sector Rig draft modules, Daily Seeded Sunrun, 178 KB zipped browser build, 60fps.
 
 - **COUNTERWEIGHT** — Tabletop Balance Roguelite (`Strategy / Tabletop / Roguelite`)
   - Play Free in Browser: https://0xsmiley.itch.io/counterweight?src=rivetbox_site
-  - Tech: Procedural Canvas 2D + synthesized brass foley, 120Hz beam torque simulation across 8 lever notches (`1×–4×`), Apothecary Loupe weight inspection, 7-Round runs, 18 Vault Relics, 3 Contracts, Endless Ledger Mode, Daily Assay Seed.
+  - Tech: Procedural Canvas 2D + synthesized brass foley, 120Hz beam torque simulation across 8 lever notches (`1×–4×`), Apothecary Loupe weight inspection, Rounds 4–7 Chamber Crosswind Gusts, elevated Overtime / Endless Shift mode (`1.5× → 2.5×+` multipliers), 18 Vault Relics, 3 Contracts, Daily Assay Seed, 55 KB zipped browser build.
 
 - **JANKJET** — Twin-Thruster Physics Rage-Incremental (`Action / Physics / Incremental`)
   - Play Free in Browser: https://0xsmiley.itch.io/jankjet?src=rivetbox_site
-  - Tech: Procedural Canvas 2D + WebAudio thruster synthesis, 120Hz substepped rigid-body physics, 1,000m vertical scrapyard climb, schematic retrofit upgrade web, Zero-Upgrade Rust Bucket Purist Mode, Ghost PB replay, full Steam Deck L2/R2 analog gamepad support.
+  - Tech: Procedural Canvas 2D + WebAudio thruster synthesis, 120Hz substepped rigid-body physics, smoothed 220m–480m shaft geometry, 250m/500m/750m milestone scrap bonuses, 1,000m vertical scrapyard climb, schematic retrofit upgrade web, Zero-Upgrade Rust Bucket Purist Mode, Ghost PB replay, full Steam Deck L2/R2 analog gamepad support, 70 KB zipped browser build.
 
 ## Verified Press Assets (0% AI)
+
+- COLD SPLICE Animated Cover (GIF): https://s54r.github.io/rivetbox/assets/cold-splice-cover.gif
+- SUNBREAK Animated Cover (GIF): https://s54r.github.io/rivetbox/assets/sunbreak-cover.gif
+- COUNTERWEIGHT Animated Cover (GIF): https://s54r.github.io/rivetbox/assets/counterweight-cover.gif
+- JANKJET Animated Cover (GIF): https://s54r.github.io/rivetbox/assets/jankjet-cover.gif
 
 - COLD SPLICE Cover Art: https://s54r.github.io/rivetbox/assets/cold-splice-cover.png
 - COLD SPLICE Porthole Floodlight Reveal: https://s54r.github.io/rivetbox/assets/cold-splice-flood.png
